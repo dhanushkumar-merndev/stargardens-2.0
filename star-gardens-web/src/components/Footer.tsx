@@ -185,8 +185,15 @@ export default function Footer() {
             <p>
               © 2024 Star Gardens. All rights reserved. Commercial & Architectural Landscape Practice.
             </p>
-            <div className="flex items-center gap-6">
+            <div className="flex flex-wrap items-center justify-center gap-4 sm:gap-6">
               <span>Bengaluru, Karnataka</span>
+              <span>•</span>
+              <Link
+                href="/privacy-policy"
+                className="hover:text-[#193D2B] transition-colors font-medium"
+              >
+                Privacy Policy
+              </Link>
               <span>•</span>
               <button
                 onClick={() => setCrmModalOpen(true)}

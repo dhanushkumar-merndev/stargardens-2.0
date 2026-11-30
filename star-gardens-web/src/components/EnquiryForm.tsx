@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useState } from "react";
+import Link from "next/link";
 import { 
   CheckCircle2, 
   AlertCircle, 
@@ -388,6 +389,14 @@ export default function EnquiryForm({ defaultCategory = "", className = "" }: En
               </span>
               <span>Fast response within 2 hours</span>
             </div>
+
+            <p className="text-[11px] text-[#718579] text-center pt-1">
+              Your brief opens in WhatsApp for review before sending. See our{" "}
+              <Link href="/privacy-policy" className="text-[#193D2B] underline hover:text-[#286746] font-medium">
+                Privacy Policy
+              </Link>
+              .
+            </p>
           </div>
         </form>
       )}
